@@ -1,0 +1,34 @@
+/*
+#grid {
+  display: grid;
+  grid-template-columns: repeat(4, 100px); 
+  gap: 10px; 
+}
+
+#grid img {
+  width: 100px;   
+  height: 100px;   
+  object-fit: cover;
+}
+*/
+
+.grid {
+  width: 605px;
+  height: 605px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.square {
+  width: 200px;
+  height: 200px;
+  border: solid black 1px;
+
+}
+
+.mole {
+  background-image: url(mole.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
